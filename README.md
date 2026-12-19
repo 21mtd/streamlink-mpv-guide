@@ -94,13 +94,26 @@ twitch-proxy-playlist-fallback
 <img width="1110" height="614" alt="{AADE684A-DC8E-439E-BBC2-259F0DA907F1}" src="https://github.com/user-attachments/assets/f390d27c-bed6-4875-97f0-8b3c247eb8bf" />
 
 
-* For [Chatterino](https://github.com/chatterino/chatterino2) users, `Settings -> External tools -> Streamlink`
+- For [Chatterino](https://github.com/chatterino/chatterino2) users, `Settings -> External tools -> Streamlink`
+ 
+  In chat, type:
+ 
+  - `/streamlink` (if current channel is live)
+ 
+  - `/streamlink <channel>`
+ 
+  - `/streamlink kick.com/<channel>` (open a Kick stream)
+ 
+  - Choose a channel tab -> ⋮ button -> Open with streamlink
+ 
+  <img width="738" height="236" alt="{B01868A8-1C2B-4D41-BCCC-5B2CBA6910BE}" src="https://github.com/user-attachments/assets/59c02e84-ba3f-4c56-b06e-219b5f91de78" />
   
-<img width="738" height="236" alt="{B01868A8-1C2B-4D41-BCCC-5B2CBA6910BE}" src="https://github.com/user-attachments/assets/59c02e84-ba3f-4c56-b06e-219b5f91de78" />
+ 
+  <img width="337" height="299" alt="{DE17AC68-5450-4DAD-BF17-33323FBD7F9C}" src="https://github.com/user-attachments/assets/d8e80b7d-b63a-473d-b7e5-dbd940d268d9" />
+ 
 
- * Choose a channel tab -> ⋮ button -> Open with streamlink
 
-<img width="337" height="299" alt="{DE17AC68-5450-4DAD-BF17-33323FBD7F9C}" src="https://github.com/user-attachments/assets/d8e80b7d-b63a-473d-b7e5-dbd940d268d9" />
+
 
 
 
@@ -118,4 +131,4 @@ https://github.com/2bc4/streamlink-ttvlol
 
 _Guide written with Streamlink 8.6.3 | mpv v0.40.0-402-gaa2dad035 | streamlink-ttvlol 8.3.0-20260701_
 
-_Last updated: 18/12/2026_
+_Last updated: 19/12/2026_
