@@ -95,6 +95,8 @@ twitch-proxy-playlist-fallback
 
 
 - For [Chatterino](https://github.com/chatterino/chatterino2) users, `Settings -> External tools -> Streamlink`
+  
+  <img width="738" height="236" alt="{B01868A8-1C2B-4D41-BCCC-5B2CBA6910BE}" src="https://github.com/user-attachments/assets/59c02e84-ba3f-4c56-b06e-219b5f91de78" />
  
   In chat, type:
  
@@ -105,8 +107,7 @@ twitch-proxy-playlist-fallback
   - `/streamlink kick.com/<channel>` (open a Kick stream)
  
   - Choose a channel tab -> ⋮ button -> Open with streamlink
- 
-  <img width="738" height="236" alt="{B01868A8-1C2B-4D41-BCCC-5B2CBA6910BE}" src="https://github.com/user-attachments/assets/59c02e84-ba3f-4c56-b06e-219b5f91de78" />
+
   
  
   <img width="337" height="299" alt="{DE17AC68-5450-4DAD-BF17-33323FBD7F9C}" src="https://github.com/user-attachments/assets/d8e80b7d-b63a-473d-b7e5-dbd940d268d9" />
